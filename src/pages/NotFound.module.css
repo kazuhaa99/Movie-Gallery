@@ -1,0 +1,16 @@
+.page {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; text-align: center; gap: 16px;
+}
+.number {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(6rem, 20vw, 12rem); font-weight: 900; line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--faint);
+  background: linear-gradient(135deg, var(--bg3), var(--surface));
+  -webkit-background-clip: text;
+}
+.title { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 700; }
+.text { color: var(--muted); max-width: 320px; }
+.link { color: var(--accent); font-size: .9rem; margin-top: 8px; }
+.link:hover { text-decoration: underline; }

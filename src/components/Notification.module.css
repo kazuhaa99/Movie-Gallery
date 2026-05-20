@@ -1,0 +1,22 @@
+.toast {
+  position: fixed; bottom: 28px; right: 28px; z-index: 999;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 12px 18px;
+  font-size: .85rem; font-weight: 500;
+  display: flex; align-items: center; gap: 10px;
+  box-shadow: 0 8px 32px rgba(0,0,0,.5);
+  animation: slideIn .3s ease;
+}
+.success { border-color: rgba(224,86,86,.3); }
+.info { border-color: rgba(86,196,120,.3); }
+
+.icon { font-size: 1rem; }
+.success .icon { color: var(--red); }
+.info .icon { color: var(--green); }
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}

@@ -1,0 +1,27 @@
+.wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  scrollbar-width: none; mask-image: linear-gradient(90deg, transparent, black 24px, black calc(100% - 24px), transparent);
+}
+.wrap::-webkit-scrollbar { display: none; }
+
+.bar {
+  display: flex; gap: 8px; padding: 4px 0;
+  width: max-content;
+}
+
+.chip {
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: .78rem; font-weight: 500; letter-spacing: .03em;
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: all .2s; white-space: nowrap;
+}
+.chip:hover { color: var(--text); border-color: var(--faint); }
+.active {
+  color: var(--bg) !important;
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  font-weight: 600;
+}

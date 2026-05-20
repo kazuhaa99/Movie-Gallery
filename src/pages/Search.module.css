@@ -1,0 +1,29 @@
+.page { padding-top: 96px; }
+.header { margin-bottom: 32px; }
+.heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem; font-weight: 700; margin-bottom: 6px;
+}
+.heading em { color: var(--accent); font-style: italic; }
+.count { font-size: .82rem; color: var(--muted); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+.list { display: flex; flex-direction: column; gap: 8px; }
+
+.skelCard {
+  aspect-ratio: 2/3; border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--surface) 25%, var(--bg3) 50%, var(--surface) 75%);
+  background-size: 200%; animation: shimmer 1.6s infinite;
+}
+
+.empty {
+  min-height: 50vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 12px; text-align: center;
+}
+.emptyIcon { font-size: 3rem; color: var(--faint); }
+.empty h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; }
+.empty p { color: var(--muted); font-size: .9rem; }

@@ -1,0 +1,70 @@
+.page { padding-top: 80px; }
+
+.controls {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 24px; gap: 16px;
+}
+.count { font-size: .82rem; color: var(--muted); }
+.right { display: flex; align-items: center; gap: 12px; }
+
+.select {
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text); border-radius: 6px;
+  padding: 8px 12px; font-size: .8rem;
+  cursor: pointer; outline: none;
+  transition: border-color .2s;
+}
+.select:hover { border-color: var(--faint); }
+
+.viewToggle {
+  display: flex; background: var(--surface);
+  border: 1px solid var(--border); border-radius: 6px; overflow: hidden;
+}
+.viewBtn {
+  padding: 8px 12px; font-size: 1rem;
+  color: var(--muted); transition: all .2s;
+}
+.viewBtn:hover { color: var(--text); background: var(--bg3); }
+.viewActive { color: var(--accent) !important; background: var(--bg3) !important; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 48px;
+}
+
+.list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 48px; }
+
+.error {
+  background: rgba(224,86,86,.1); border: 1px solid rgba(224,86,86,.2);
+  border-radius: var(--radius-lg); padding: 16px; color: var(--red);
+  margin-bottom: 24px; font-size: .88rem;
+}
+
+/* Skeleton loaders */
+.skelCard {
+  aspect-ratio: 2/3; border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--surface) 25%, var(--bg3) 50%, var(--surface) 75%);
+  background-size: 200%; animation: shimmer 1.6s infinite;
+}
+.listSkeleton { display: flex; flex-direction: column; gap: 8px; margin-bottom: 48px; }
+.skelListCard {
+  height: 108px; border-radius: var(--radius-lg);
+  background: linear-gradient(90deg, var(--surface) 25%, var(--bg3) 50%, var(--surface) 75%);
+  background-size: 200%; animation: shimmer 1.6s infinite;
+}
+
+.pagination {
+  display: flex; align-items: center; justify-content: center; gap: 16px;
+  padding: 32px 0;
+}
+.pageBtn {
+  padding: 10px 24px; border-radius: 6px;
+  background: var(--surface); border: 1px solid var(--border);
+  color: var(--text); font-size: .85rem; font-weight: 500;
+  transition: all .2s;
+}
+.pageBtn:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+.pageBtn:disabled { opacity: .35; cursor: not-allowed; }
+.pageNum { font-size: .85rem; color: var(--muted); }
